@@ -1683,8 +1683,6 @@
     <string name="start_navigation">导航已开始</string>
     <string name="stop_navigation">导航已停止</string>
     <string name="backtrack_automation">Backtrack 自动化</string>
-    <string name="backtrack_automation_prompt_message">导航时用 Backtrack 自动记录你的路线吗？</string>
-    <string name="no_thanks">不，谢了</string>
     <string name="nearby">附近</string>
     <string name="navigation_show_hidden_nearby">显示隐藏信标和路径</string>
     <string name="navigation_show_hidden_nearby_description">在“附近”列表中</string>
@@ -1727,7 +1725,6 @@
     <string name="sleep_sounds_playing_until">播放中，%s 停止</string>
     <string name="sleep_timer_change">更改睡眠定时器</string>
     <string name="climate_monthly_total">月度总计 %s</string>
-    <string name="freezing">冰点</string>
     <string name="weather_alert_chance">%1$s, %2$s 概率</string>
     <string name="weather_rain_chance">下雨概率 %s</string>
     <string name="weather_snow_chance">降雪概率 %s</string>

@@ -1676,8 +1676,6 @@
     <string name="stop_navigation">La navigation a été interrompue</string>
     <string name="backtrack_stop_automatic_only">Uniquement si le démarrage est automatique</string>
     <string name="backtrack_automation">Automatisation du retour en arrière</string>
-    <string name="backtrack_automation_prompt_message">Enregistrer automatiquement votre itinéraire avec Backtrack pendant la navigation ?</string>
-    <string name="no_thanks">Non, merci</string>
     <string name="tonights_forecast">Prévisions pour ce soir</string>
     <string name="weather_mostly_clear">Plutôt dégagé</string>
     <string name="weather_cloudy">Nuageux</string>

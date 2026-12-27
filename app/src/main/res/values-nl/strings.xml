@@ -1702,8 +1702,6 @@
     <string name="stop_navigation">Navigatie gestopt</string>
     <string name="backtrack_stop_automatic_only">Mits automatisch gestart</string>
     <string name="backtrack_automation">Automatische terugweg</string>
-    <string name="backtrack_automation_prompt_message">Automatisch je route opnemen terwijl je navigeert?</string>
-    <string name="no_thanks">Nee bedankt</string>
     <string name="nearby">Nabij</string>
     <string name="navigation_show_hidden_nearby">Verborgen bakens en paden weergeven</string>
     <string name="navigation_show_hidden_nearby_description">In de lijst Nabij</string>
@@ -1746,7 +1744,6 @@
     <string name="weather_rain_chance">%s regen</string>
     <string name="weather_snow_chance">%s sneeuw</string>
     <string name="climate_monthly_total">%s maandelijks totaal</string>
-    <string name="freezing">IJskoud</string>
     <string name="sleep_sounds_choose">Geluiden kiezen</string>
     <string name="sleep_sounds_all">Alle geluiden</string>
     <string name="play">Afspelen</string>
